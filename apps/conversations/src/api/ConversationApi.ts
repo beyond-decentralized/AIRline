@@ -45,7 +45,7 @@ export class ConversationApi {
             participantUserNames.push(participantUserAccount.username)
         }
         const repository = await this.repositoryApi.create(
-            'Conversation: ' + participantUserNames.join(', '), true
+            18, 'Conversation: ' + participantUserNames.join(', '), true
         )
         
         const conversation = new Conversation()
